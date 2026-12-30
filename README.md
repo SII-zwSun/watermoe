@@ -1,5 +1,7 @@
 # 🌊 WaterMoE
 
+[English](README_EN.md) | 中文
+
 [![ICLR 2027](https://img.shields.io/badge/ICLR%202027-Accepted-2563eb)](https://arxiv.org/abs/2607.13099)
 [![arXiv](https://img.shields.io/badge/arXiv-2607.13099-b31b1b)](https://arxiv.org/abs/2607.13099)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e)](LICENSE)
