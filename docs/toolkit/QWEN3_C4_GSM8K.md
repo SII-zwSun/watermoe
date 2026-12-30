@@ -41,4 +41,4 @@ bash scripts/run_qwen3_c4_gsm8k.sh \
 - clean / 水印生成结束并退出子进程后再评分和计算 PPL。C4 评价 PPL，GSM8K 评价最终答案准确度。
 - `--plan-only` 检查真实模型、数据和划分；`--resume` 恢复同一输出目录。输出包括 `plan.json`、`results.json`、各任务 `summary.json` 与日志。
 
-动态阈值评价使用 [README](../../README.md#快速开始) 中的 `run_experiment.sh run`；该多 GPU 启动器使用独立 C4 固定阈值协议。
+动态阈值评价使用 [README](../../README.md#-快速开始) 中的 `run_experiment.sh run`；该多 GPU 启动器使用独立 C4 固定阈值协议。

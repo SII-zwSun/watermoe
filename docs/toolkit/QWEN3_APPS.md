@@ -32,4 +32,4 @@ python -m watermoe_vllm.toolkit quality --dataset apps \
   --output outputs/qwen3_apps/quality.watermarked.json
 ```
 
-clean 组替换输入文件名。原始测试 metadata 必须保留；执行限制和隔离说明见 [评测说明](EVALUATION_RELIABILITY.md)。若希望先校准再跨 APPS/GSM8K 等数据集复用同一阈值，可使用 [README 的统一入口](../../README.md#独立-c4-校准与跨数据集检测)。
+clean 组替换输入文件名。原始测试 metadata 必须保留；执行限制和隔离说明见 [评测说明](EVALUATION_RELIABILITY.md)。若希望先校准再跨 APPS/GSM8K 等数据集复用同一阈值，可使用 [README 的统一入口](../../README.md#-独立-c4-校准与跨数据集检测)。
