@@ -40,12 +40,6 @@
       "bytes": 35
     },
     {
-      "path": "instruction_following_eval/README.md",
-      "source_url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/README.md",
-      "sha256": "fef3c44408e4b39837af345095ccce7da798853fd60ea94a1de63afa9d3d67b3",
-      "bytes": 1457
-    },
-    {
       "path": "instruction_following_eval/LICENSE",
       "source_url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/LICENSE",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",

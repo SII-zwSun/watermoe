@@ -27,7 +27,7 @@ PINNED_COMMIT = "e6890f85757dd84e27ca6df2dd30651dafad28e0"
 REPOSITORY = "google-research/google-research"
 SOURCE_FILES = (
     "evaluation_lib.py", "evaluation_main.py", "instructions.py",
-    "instructions_registry.py", "instructions_util.py", "requirements.txt", "README.md",
+    "instructions_registry.py", "instructions_util.py", "requirements.txt",
 )
 DEPENDENCIES = {
     "langdetect": "langdetect==1.0.9",

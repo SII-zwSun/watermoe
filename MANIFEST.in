@@ -1,11 +1,9 @@
-include README.md README_EN.md LICENSE NOTICE THIRD_PARTY_NOTICES.md
+include README.md LICENSE NOTICE
 recursive-include LICENSES *.txt
 recursive-include configs *.json
 recursive-include scripts *.py *.sh
-recursive-include docs *.md
-include data/README.md
-include vendor/README.md vendor/ifeval_manifest.json
-recursive-include vendor/instruction_following_eval *.py *.md *.txt LICENSE
+include vendor/ifeval_manifest.json
+recursive-include vendor/instruction_following_eval *.py *.txt LICENSE
 recursive-include watermoe_vllm/_vendor/apps *.py *.json LICENSE
 global-exclude *.py[cod]
 global-exclude __pycache__
