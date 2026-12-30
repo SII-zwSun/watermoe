@@ -1,0 +1,15 @@
+{
+  "name": "mmlu",
+  "samples": 100,
+  "paths": [
+    "mmlu/test.jsonl",
+    "mmlu/data/test"
+  ],
+  "sampling": {
+    "min_tokens": 0,
+    "max_tokens": 8192,
+    "ignore_eos": false
+  },
+  "max_model_len": 16384,
+  "quality_metric": "answer accuracy"
+}

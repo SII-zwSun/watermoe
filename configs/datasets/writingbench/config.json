@@ -1,0 +1,15 @@
+{
+  "name": "writingbench",
+  "samples": 100,
+  "paths": [
+    "writingbench/test.jsonl",
+    "writingbench/processed_writingbench.jsonl"
+  ],
+  "sampling": {
+    "min_tokens": 32,
+    "max_tokens": 8192,
+    "ignore_eos": false
+  },
+  "max_model_len": 32768,
+  "quality_metric": "PPL (no rubric judge)"
+}

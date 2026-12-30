@@ -1,0 +1,8 @@
+{
+  "prefix_length": 2,
+  "eps": 1e-20,
+  "temperature": 1.0,
+  "seed": 42,
+  "rng_backend": "context_sum_sha256_torch_cpu",
+  "row_cache_size": 16
+}

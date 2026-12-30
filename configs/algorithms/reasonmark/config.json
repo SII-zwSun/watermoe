@@ -1,0 +1,19 @@
+{
+  "gamma": 0.5,
+  "hash_key": 15485863,
+  "prefix_length": 1,
+  "f_scheme": "time",
+  "window_scheme": "left",
+  "delta0": 1.5,
+  "delta_lambda": 3.0,
+  "beta0": 0.1,
+  "top_k_candidates": 10,
+  "critical_tokens": 10,
+  "think_end": "</think>",
+  "rng_backend": "torch_cpu",
+  "psv_solver": "deterministic_svd",
+  "trace_cache_requests": 2,
+  "filter_pos": true,
+  "pos_filter_backend": "manual",
+  "embedding_path": ""
+}

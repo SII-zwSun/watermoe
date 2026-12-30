@@ -1,0 +1,15 @@
+{
+  "name": "fiqa",
+  "samples": 100,
+  "paths": [
+    "fiqa/test.jsonl",
+    "FiQA/FiQA.jsonl"
+  ],
+  "sampling": {
+    "min_tokens": 32,
+    "max_tokens": 4096,
+    "ignore_eos": false
+  },
+  "max_model_len": 16384,
+  "quality_metric": "ROUGE"
+}

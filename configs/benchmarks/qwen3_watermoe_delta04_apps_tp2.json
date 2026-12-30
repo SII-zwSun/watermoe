@@ -1,0 +1,60 @@
+{
+  "model": "/path/to/Qwen3-30B-A3B-Thinking-2507",
+  "dataset_root": "data",
+  "dataset_paths": {
+    "apps": "data/apps/test.jsonl"
+  },
+  "gpus_per_job": 2,
+  "batch_size": 100,
+  "test_samples": 100,
+  "calibration_samples": 1000,
+  "seed": 42,
+  "target_fpr": 0.01,
+  "algorithms": [
+    "watermoe"
+  ],
+  "datasets": [
+    "apps"
+  ],
+  "algorithm_configs": {
+    "watermoe": {
+      "bias": 0.4,
+      "score": "llr_mean"
+    }
+  },
+  "quality": {
+    "allow_code_execution": true,
+    "code_evaluator": "apps_subprocess",
+    "code_timeout_seconds": 120,
+    "code_memory_mb": 2048
+  },
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0
+  },
+  "budgets": {
+    "c4": {
+      "min_tokens": 400,
+      "max_tokens": 400,
+      "ignore_eos": true
+    },
+    "apps": {
+      "min_tokens": 32,
+      "max_tokens": 8192,
+      "ignore_eos": false
+    }
+  },
+  "engine": {
+    "dtype": "bfloat16",
+    "max_model_len": 16384,
+    "max_num_batched_tokens": 8192,
+    "gpu_memory_utilization": 0.9,
+    "enforce_eager": true,
+    "enable_chunked_prefill": true,
+    "enable_prefix_caching": false,
+    "enable_expert_parallel": false,
+    "disable_custom_all_reduce": true,
+    "moe_backend": "triton"
+  }
+}

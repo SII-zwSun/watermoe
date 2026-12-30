@@ -1,0 +1,36 @@
+{
+  "generation": [
+    {
+      "name": "target",
+      "overrides": {
+        "placement": "target"
+      }
+    },
+    {
+      "name": "draft",
+      "overrides": {
+        "placement": "draft"
+      }
+    },
+    {
+      "name": "both",
+      "overrides": {
+        "placement": "both"
+      }
+    }
+  ],
+  "detection": [
+    {
+      "name": "fp32",
+      "overrides": {
+        "engine": {
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "name": "bf16",
+      "overrides": {}
+    }
+  ]
+}

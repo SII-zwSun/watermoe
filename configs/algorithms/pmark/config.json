@@ -1,0 +1,20 @@
+{
+  "gamma": 0.25,
+  "dimension_d": 3,
+  "margin_m": 0.05,
+  "prime_P": 15485863,
+  "projection_seed": 1234,
+  "N_max": 100,
+  "embedder": "sentence-transformers/all-mpnet-base-v1",
+  "sentence_splitter": "regex",
+  "num_samples": 100,
+  "channels": 1,
+  "pivot_seed": 42,
+  "secret_key": 15485863,
+  "parallel": false,
+  "median_method": "torch",
+  "soft_count_K": 250.0,
+  "tolerance": 0.001,
+  "sentence_max_tokens": 128,
+  "detection_seed": 42137
+}

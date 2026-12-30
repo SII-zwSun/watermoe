@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "watermoe-vllm"
+version = "0.2.0"
+description = "WaterMoE multi-algorithm watermarking and inference deployment research toolkit"
+readme = "README_EN.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/SII-zwSun/watermoe"
+Repository = "https://github.com/SII-zwSun/watermoe"
+Paper = "https://arxiv.org/abs/2607.13099"
+
+[project.optional-dependencies]
+runtime = ["vllm==0.19.1", "rouge-score==0.1.2", "matplotlib>=3.7"]
+semantic = ["bert-score==0.3.13"]
+toolkit = ["numpy>=1.24,<3", "scipy>=1.10,<2", "transformers==5.6.2", "rouge-score==0.1.2", "sentence-transformers>=3,<6"]
+codecontests = ["pyarrow==24.0.0", "numpy>=1.24,<3"]
+hf = ["accelerate>=1,<2"]
+
+[project.scripts]
+watermoe-vllm = "watermoe_vllm.cli:main"
+watermoe-toolkit = "watermoe_vllm.toolkit.cli:main"
+spec-water = "watermoe_vllm.spec_water.cli:main"
+
+[project.entry-points."vllm.general_plugins"]
+watermoe = "watermoe_vllm:register"
+spec_water = "watermoe_vllm.spec_water:register"
+
+[tool.setuptools.packages.find]
+include = ["watermoe_vllm*"]
+
+[tool.setuptools.package-data]
+watermoe_vllm = ["_vendor/apps/testing_util.py", "_vendor/apps/manifest.json", "_vendor/apps/LICENSE"]

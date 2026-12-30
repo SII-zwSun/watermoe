@@ -1,0 +1,9 @@
+{
+  "algorithm": "iclr26_gumbel",
+  "key": 42,
+  "context_width": 4,
+  "synthid_depth": 30,
+  "secondary_key": 538193,
+  "acceptance_key": 7919,
+  "detection_tau": 0.5
+}

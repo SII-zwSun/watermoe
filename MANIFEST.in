@@ -1,0 +1,19 @@
+include README.md README_EN.md LICENSE NOTICE THIRD_PARTY_NOTICES.md
+recursive-include LICENSES *.txt
+recursive-include configs *.json
+recursive-include scripts *.py *.sh
+recursive-include docs *.md
+include data/README.md
+include vendor/README.md vendor/ifeval_manifest.json
+recursive-include vendor/instruction_following_eval *.py *.md *.txt LICENSE
+recursive-include watermoe_vllm/_vendor/apps *.py *.json LICENSE
+global-exclude *.py[cod]
+global-exclude __pycache__
+prune outputs
+prune .cache
+prune .pytest_cache
+prune build
+prune dist
+prune tests
+prune vendor/site-packages
+prune vendor/nltk_data

@@ -1,0 +1,10 @@
+{
+  "gamma": 0.25,
+  "dimension_d": 3,
+  "margin_m": 0.05,
+  "prime_P": 15485863,
+  "projection_seed": 1234,
+  "N_max": 100,
+  "embedder": "sentence-transformers/all-mpnet-base-v1",
+  "sentence_splitter": "regex"
+}

@@ -1,0 +1,73 @@
+{
+  "algorithm": {
+    "name": "kgw",
+    "config": {}
+  },
+  "generation": {
+    "backend": "vllm",
+    "model": "/absolute/path/to/model",
+    "engine": {
+      "dtype": "bfloat16",
+      "max_model_len": 4096,
+      "enforce_eager": true,
+      "enable_prefix_caching": false,
+      "disable_log_stats": false
+    },
+    "sampling": {
+      "min_tokens": 32,
+      "max_tokens": 256,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "ignore_eos": false
+    }
+  },
+  "detection": {
+    "backend": "vllm",
+    "model": "/absolute/path/to/model",
+    "engine": {
+      "dtype": "bfloat16",
+      "max_model_len": 4096,
+      "enforce_eager": true,
+      "enable_prefix_caching": false
+    }
+  },
+  "datasets": [
+    {
+      "name": "c4",
+      "path": "/absolute/path/to/test_c4.jsonl",
+      "limit": 200
+    },
+    {
+      "name": "gsm8k",
+      "path": "/absolute/path/to/test_gsm8k.jsonl",
+      "limit": 200,
+      "sampling": {
+        "min_tokens": 32,
+        "max_tokens": 1024
+      }
+    }
+  ],
+  "calibration": {
+    "protocol": "fixed",
+    "target_fpr": 0.01,
+    "artifact": null,
+    "datasets": [
+      {
+        "name": "c4",
+        "path": "/absolute/path/to/independent_calibration.jsonl",
+        "limit": 1000
+      }
+    ]
+  },
+  "quality": {
+    "enabled": true,
+    "reference_logprobs": true,
+    "allow_code_execution": false
+  },
+  "hidden_states": {
+    "enabled": false,
+    "trajectory": true,
+    "limit": 8
+  }
+}

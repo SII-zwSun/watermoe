@@ -1,0 +1,15 @@
+{
+  "name": "gsm8k",
+  "samples": 100,
+  "paths": [
+    "gsm8k/test.jsonl",
+    "gsm8k_data/gsm8k.jsonl"
+  ],
+  "sampling": {
+    "min_tokens": 32,
+    "max_tokens": 8192,
+    "ignore_eos": false
+  },
+  "max_model_len": 16384,
+  "quality_metric": "exact match"
+}

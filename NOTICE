@@ -1,0 +1,19 @@
+WaterMoE: Expert-Routing-based Watermarking for High Fidelity and Efficiency.
+Paper: https://arxiv.org/abs/2607.13099
+Original project contributions: Copyright (c) 2026 Zewen Sun, MIT License.
+Third-party components retain the following notices and upstream licenses.
+The optional legacy 60-expert table and historical regression behavior originate
+from WaterMoE-main/watermark/watermoe/watermoe_qwen.py, based on MarkLLM:
+Copyright 2024 THU-BPM MarkLLM. Licensed under the Apache License, Version 2.0.
+https://www.apache.org/licenses/LICENSE-2.0
+
+Official third-party IFEval files, when installed under vendor/, retain their
+original Google Research copyright headers and license. See vendor provenance.
+
+The toolkit KGW, EXP-Gumbel, EWD, SynthID, MorphMark and SemStamp ports adapt
+algorithmic implementations from THU-BPM MarkLLM / the user's SmartWater-main:
+Copyright 2024 THU-BPM MarkLLM. Licensed under Apache-2.0.
+The ReasonMark port adapts Lix0101/ReasonMark (Apache-2.0).
+Portability changes and independent formula implementations are documented in
+docs/toolkit/ALGORITHMS.md and THIRD_PARTY_NOTICES.md. These attributions do not
+assert a license for the user's WaterMoE manuscript or the entire repository.

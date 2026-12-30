@@ -1,0 +1,8 @@
+{
+  "bias": 0.4,
+  "hash_key": 15485863,
+  "green_fraction": 0.5,
+  "map_mode": "keyed",
+  "first_layer": "skip",
+  "score": "llr_mean"
+}

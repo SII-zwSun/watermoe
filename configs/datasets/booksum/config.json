@@ -1,0 +1,15 @@
+{
+  "name": "booksum",
+  "samples": 100,
+  "paths": [
+    "booksum/test.jsonl",
+    "booksum/proceeded_booksum.csv"
+  ],
+  "sampling": {
+    "min_tokens": 400,
+    "max_tokens": 400,
+    "ignore_eos": true
+  },
+  "max_model_len": 8192,
+  "quality_metric": "PPL, ROUGE"
+}

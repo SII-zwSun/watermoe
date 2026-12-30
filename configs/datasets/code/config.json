@@ -1,0 +1,15 @@
+{
+  "name": "code",
+  "samples": 100,
+  "paths": [
+    "code/test.jsonl",
+    "code/code.jsonl"
+  ],
+  "sampling": {
+    "min_tokens": 32,
+    "max_tokens": 16384,
+    "ignore_eos": false
+  },
+  "max_model_len": 32768,
+  "quality_metric": "pass@1"
+}

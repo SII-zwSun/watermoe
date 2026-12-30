@@ -1,0 +1,84 @@
+{
+  "generation": [
+    {
+      "name": "bf16",
+      "overrides": {}
+    },
+    {
+      "name": "fp32",
+      "overrides": {
+        "engine": {
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "name": "fp16",
+      "overrides": {
+        "engine": {
+          "dtype": "float16"
+        }
+      }
+    },
+    {
+      "name": "fp8kv",
+      "overrides": {
+        "engine": {
+          "kv_cache_dtype": "fp8",
+          "calculate_kv_scales": true
+        }
+      }
+    },
+    {
+      "name": "prefix_cache",
+      "overrides": {
+        "engine": {
+          "enable_prefix_caching": true
+        }
+      }
+    },
+    {
+      "name": "cuda_graph",
+      "overrides": {
+        "engine": {
+          "enforce_eager": false
+        }
+      }
+    }
+  ],
+  "detection": [
+    {
+      "name": "bf16",
+      "overrides": {
+        "engine": {
+          "dtype": "bfloat16"
+        }
+      }
+    },
+    {
+      "name": "fp32",
+      "overrides": {
+        "engine": {
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "name": "fp16",
+      "overrides": {
+        "engine": {
+          "dtype": "float16"
+        }
+      }
+    },
+    {
+      "name": "fp8kv",
+      "overrides": {
+        "engine": {
+          "kv_cache_dtype": "fp8",
+          "calculate_kv_scales": true
+        }
+      }
+    }
+  ]
+}

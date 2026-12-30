@@ -1,0 +1,7 @@
+{
+  "method": "mc_mse",
+  "base_algorithm": "synthid",
+  "base_config": {},
+  "secondary_key": 538193,
+  "pseudo_acceptance": false
+}

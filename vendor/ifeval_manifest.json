@@ -1,0 +1,62 @@
+{
+  "repository": "https://github.com/google-research/google-research",
+  "commit": "e6890f85757dd84e27ca6df2dd30651dafad28e0",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "path": "instruction_following_eval/evaluation_lib.py",
+      "source_url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/evaluation_lib.py",
+      "sha256": "35decc06000718487f44d7deafa6d3f48a8ec0886281edf40162c0265b7d248c",
+      "bytes": 6984
+    },
+    {
+      "path": "instruction_following_eval/evaluation_main.py",
+      "source_url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/evaluation_main.py",
+      "sha256": "e6df07a04d25a0e7134933ba2400c26e0129a243e449c88df55043e583fc4b4a",
+      "bytes": 2449
+    },
+    {
+      "path": "instruction_following_eval/instructions.py",
+      "source_url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/instructions.py",
+      "sha256": "60e086f5342a03ce8e18b64bbcccf86308f523c08aa826707a562150a52f3edf",
+      "bytes": 55162
+    },
+    {
+      "path": "instruction_following_eval/instructions_registry.py",
+      "source_url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/instructions_registry.py",
+      "sha256": "ec92d72c264f6d906978613085db262356174300370a3fffe6fefd5969ce9cfc",
+      "bytes": 7240
+    },
+    {
+      "path": "instruction_following_eval/instructions_util.py",
+      "source_url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/instructions_util.py",
+      "sha256": "a73797261eee5bf447e279d82a2b700b1bdd3cb1193412dbab1270a85832bc6b",
+      "bytes": 19538
+    },
+    {
+      "path": "instruction_following_eval/requirements.txt",
+      "source_url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/requirements.txt",
+      "sha256": "1b1716c9ac21b9cc2bd0d7354ed8f7b6982ccf35598529601a7c08508acec94a",
+      "bytes": 35
+    },
+    {
+      "path": "instruction_following_eval/README.md",
+      "source_url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval/README.md",
+      "sha256": "fef3c44408e4b39837af345095ccce7da798853fd60ea94a1de63afa9d3d67b3",
+      "bytes": 1457
+    },
+    {
+      "path": "instruction_following_eval/LICENSE",
+      "source_url": "https://raw.githubusercontent.com/google-research/google-research/e6890f85757dd84e27ca6df2dd30651dafad28e0/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "path": "instruction_following_eval/__init__.py",
+      "source_url": null,
+      "sha256": "34263e21db30d8e32d1bdb9b340dc964603cc581d024da37445c76d9af349a5c",
+      "bytes": 80,
+      "generated": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "spec_water_algor": "iclr26_gumbel",
+  "algorithm": {"name": "spec_water", "config": {}},
+  "generation": {
+    "backend": "vllm", "model": "/absolute/path/to/target",
+    "engine": {"dtype": "bfloat16", "max_model_len": 4096,
+               "tensor_parallel_size": 1, "enforce_eager": true},
+    "draft": {"model": "/absolute/path/to/draft", "engine": {"dtype": "bfloat16"}},
+    "speculative": {"enabled": true, "method": "draft_model", "num_tokens": 5}
+  },
+  "detection": {"model": "/absolute/path/to/target"},
+  "datasets": [{"name": "c4", "path": "/absolute/path/to/c4.jsonl", "limit": 100}],
+  "calibration": {"protocol": "dynamic"}
+}

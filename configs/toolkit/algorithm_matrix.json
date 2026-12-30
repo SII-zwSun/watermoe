@@ -1,0 +1,54 @@
+{
+  "algorithms": [
+    {
+      "name": "kgw",
+      "config": {}
+    },
+    {
+      "name": "exp_gumbel",
+      "config": {}
+    },
+    {
+      "name": "ewd",
+      "config": {}
+    },
+    {
+      "name": "synthid",
+      "config": {}
+    },
+    {
+      "name": "morphmark",
+      "config": {}
+    },
+    {
+      "name": "semstamp",
+      "config": {
+        "embedder": "/absolute/path/to/local-sentence-transformer"
+      }
+    },
+    {
+      "name": "pmark",
+      "config": {
+        "embedder": "/absolute/path/to/local-sentence-transformer"
+      }
+    },
+    {
+      "name": "reasonmark",
+      "config": {
+        "embedding_path": "/absolute/path/to/input_embeddings.pt"
+      }
+    }
+  ],
+  "generation": [
+    {
+      "name": "bf16",
+      "overrides": {}
+    }
+  ],
+  "detection": [
+    {
+      "name": "bf16",
+      "overrides": {}
+    }
+  ]
+}

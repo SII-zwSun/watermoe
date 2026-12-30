@@ -1,0 +1,16 @@
+{
+  "commit": "362aedc3c71cd7d9bd2fc96a6c80e11dbc38c7a5",
+  "files": [
+    {
+      "path": "testing_util.py",
+      "source_url": "https://raw.githubusercontent.com/hendrycks/apps/362aedc3c71cd7d9bd2fc96a6c80e11dbc38c7a5/eval/testing_util.py",
+      "sha256": "9a4e58ff2634ef606c42597457c0733910862e0588ea750d901265bbfe65d36f"
+    },
+    {
+      "path": "LICENSE",
+      "source_url": "https://raw.githubusercontent.com/hendrycks/apps/362aedc3c71cd7d9bd2fc96a6c80e11dbc38c7a5/LICENSE",
+      "sha256": "8f6401fb0b1fbfcac17aac8d61e4e1b0d2de9aa190d8aa655fedc5fd783b2ace"
+    }
+  ],
+  "runtime_adapter": "stdlib ModuleType+exec for pyext.RuntimeModule.from_string; upstream source unchanged"
+}
